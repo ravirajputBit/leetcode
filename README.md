@@ -761,6 +761,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/ravirajputBit/leetcode/tree/main/0647-palindromic-substrings/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/ravirajputBit/leetcode/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/ravirajputBit/leetcode/tree/main/C++/Medium/0678-valid-parenthesis-string/) | Medium |
+| [0709-to-lower-case](https://github.com/ravirajputBit/leetcode/tree/main/Python3/Easy/0709-to-lower-case/) | Easy |
 | [0763-partition-labels](https://github.com/ravirajputBit/leetcode/tree/main/0763-partition-labels/) | Medium |
 | [0856-score-of-parentheses](https://github.com/ravirajputBit/leetcode/tree/main/C++/Medium/0856-score-of-parentheses/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/ravirajputBit/leetcode/tree/main/C++/Easy/1021-remove-outermost-parentheses/) | Easy |
