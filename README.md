@@ -534,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/ravirajputBit/leetcode/tree/main/Python3/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/ravirajputBit/leetcode/tree/main/Java/Medium/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/ravirajputBit/leetcode/tree/main/1486-xor-operation-in-an-array/) | Easy |
+| [1518-water-bottles](https://github.com/ravirajputBit/leetcode/tree/main/Python3/Easy/1518-water-bottles/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ravirajputBit/leetcode/tree/main/C++/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1551-minimum-operations-to-make-array-equal](https://github.com/ravirajputBit/leetcode/tree/main/1551-minimum-operations-to-make-array-equal/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ravirajputBit/leetcode/tree/main/C++/Hard/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
@@ -896,6 +897,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0657-robot-return-to-origin](https://github.com/ravirajputBit/leetcode/tree/main/0657-robot-return-to-origin/) | Easy |
 | [1260-shift-2d-grid](https://github.com/ravirajputBit/leetcode/tree/main/1260-shift-2d-grid/) | Easy |
 | [1389-create-target-array-in-the-given-order](https://github.com/ravirajputBit/leetcode/tree/main/1389-create-target-array-in-the-given-order/) | Easy |
+| [1518-water-bottles](https://github.com/ravirajputBit/leetcode/tree/main/Python3/Easy/1518-water-bottles/) | Easy |
 | [1701-average-waiting-time](https://github.com/ravirajputBit/leetcode/tree/main/C++/Medium/1701-average-waiting-time/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/ravirajput-bit/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/ravirajputBit/leetcode/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
