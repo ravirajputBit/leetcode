@@ -699,6 +699,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/ravirajputBit/leetcode/tree/main/C++/Easy/0231-power-of-two/) | Easy |
 | [0338-counting-bits](https://github.com/ravirajputBit/leetcode/tree/main/C++/Easy/0338-counting-bits/) | Easy |
 | [0389-find-the-difference](https://github.com/ravirajput-bit/leetcode/tree/master/0389-find-the-difference) |
+| [0461-hamming-distance](https://github.com/ravirajputBit/leetcode/tree/main/Python3/Easy/0461-hamming-distance/) | Easy |
 | [0476-number-complement](https://github.com/ravirajputBit/leetcode/tree/main/0476-number-complement/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/ravirajputBit/leetcode/tree/main/C++/Medium/1386-cinema-seat-allocation/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/ravirajputBit/leetcode/tree/main/1486-xor-operation-in-an-array/) | Easy |
