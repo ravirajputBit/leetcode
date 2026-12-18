@@ -543,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/ravirajputBit/leetcode/tree/main/0877-stone-game/) | Medium |
 | [0991-broken-calculator](https://github.com/ravirajputBit/leetcode/tree/main/0991-broken-calculator/) | Medium |
 | [1025-divisor-game](https://github.com/ravirajputBit/leetcode/tree/main/Python3/Easy/1025-divisor-game/) | Easy |
+| [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/ravirajputBit/leetcode/tree/main/Python3/Easy/1317-convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy |
 | [1323-maximum-69-number](https://github.com/ravirajputBit/leetcode/tree/main/1323-maximum-69-number/) | Easy |
 | [1344-angle-between-hands-of-a-clock](https://github.com/ravirajputBit/leetcode/tree/main/1344-angle-between-hands-of-a-clock/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/ravirajputBit/leetcode/tree/main/Python3/Medium/1352-product-of-the-last-k-numbers/) | Medium |
