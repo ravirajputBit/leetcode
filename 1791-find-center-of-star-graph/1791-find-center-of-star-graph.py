@@ -1,0 +1,4 @@
+class Solution:
+    def findCenter(self, e: list[list[int]]) -> int:
+        if(e[0][0] == e[1][0] or e[0][0] == e[1][1]): return e[0][0]
+        return e[0][1]
