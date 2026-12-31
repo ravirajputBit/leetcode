@@ -1,11 +1,4 @@
 class Solution:
-    def findCenter(self, edges: list[list[int]]) -> int:
-        mp = dict()
-        for e in edges:
-            mp[e[0]] = mp.get(e[0], 0) + 1
-            mp[e[1]] = mp.get(e[1], 0) + 1
-
-        for m, n in mp.items():
-            if n == len(edges):
-                return m
-        return -1
+    def findCenter(self, e: list[list[int]]) -> int:
+        if(e[0][0] == e[1][0] or e[0][0] == e[1][1]): return e[0][0]
+        return e[0][1]
